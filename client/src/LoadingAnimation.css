@@ -1,0 +1,30 @@
+.loading-container {
+  position: relative;
+  width: 400px;
+  height: 150px;
+  margin: 2rem auto;
+}
+
+.paper-gif, .human-gif {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+}
+
+.paper-gif {
+  right: 0;
+}
+
+.human-gif {
+  top: 0;
+  animation: moveToPaper 3s linear infinite;
+}
+
+@keyframes moveToPaper {
+  0% {
+    left: 0;
+  }
+  100% {
+    left: 250px; /* Move to the edge of the paper */
+  }
+}
